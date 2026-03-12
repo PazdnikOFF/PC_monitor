@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/pazdnikoff/Documents/PlatformIO/Projects/pc_monitoring/**)"
+    ]
+  }
+}
